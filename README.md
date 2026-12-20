@@ -19,3 +19,7 @@ Use nonnegative amounts in cents and local service dates in YYYY-MM-DD format. W
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `daily_paid`
+
+Show daily charges in cents after both daily and weekly caps. Input files support UTF-8 with or without a byte order mark.
